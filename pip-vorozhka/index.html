@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<script type="importmap">{"imports":{"three":"https://fournarin.github.io/claymation/three-0.162.0/build/three.module.min.js","three/addons/":"https://fournarin.github.io/claymation/three-0.162.0/examples/jsm/"}}</script>
 <title>Піп-ворожка</title>
 <style>
 @font-face{font-family:"Inclusion UKR";src:url("inclusion.ukr-regular.woff2") format("woff2");font-display:swap}
@@ -17,6 +18,7 @@ h1{line-height:1.2;margin:0 0 1rem} p{margin:0 0 1em} a{color:#245576} footer{ma
 #jump{margin-top:1rem} #jump summary{cursor:pointer;color:#245576;font-size:.85em}
 #jump form{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin-top:.5rem}
 #jump input{font:inherit;width:5ch;min-height:48px;border:1px solid #245576;border-radius:.4em;padding-inline:.4em;background:transparent;color:inherit}
+#horse-scene{margin-top:1rem} #scene-preview canvas{display:block;width:100%;height:auto;border-radius:.75rem;margin-top:.75rem}
 </style></head><body><main><h1>Піп-ворожка</h1><section id="reader" hidden>
 <p id="sentence" aria-live="polite" aria-atomic="true"></p>
 <nav aria-label="Перехід між реченнями"><button id="prev" type="button">Назад</button><button id="next" type="button">Далі</button></nav>
@@ -25,6 +27,7 @@ h1{line-height:1.2;margin:0 0 1rem} p{margin:0 0 1em} a{color:#245576} footer{ma
 <form><label for="jump-number">Номер</label><input id="jump-number" type="number" inputmode="numeric" min="1" step="1" required>
 <button type="submit">Перейти</button></form>
 </details>
+<aside id="horse-scene" hidden><button id="play-scene" type="button">Оживити сцену</button><div id="scene-preview"></div><div id="scene-status" role="status"></div></aside>
 </section><article id="story">
 <p><span class="dropcap dropcap--zh">Ж</span>ив собі у якомусь селі піп, та такий бідний, такий бідний! Не плужило йому якось: чи скотину заведе, чи свининку, чи кобилку,— і є чим годувать,— гляди, й подохне, або вовк поїсть. Ніяк не розживеться. І синів три було в нього, хлопці уже на зрості, давно б уже й учить оддать, так лихо,— ні за що. Байдикують собі дома при батьку; звісно, не косить, ні жать не підуть.— поповичі, стидно.</p><p>От і приходить раз до того попа староста церковний та й каже.</p><p>— Ви знаєте, батюшко, оце ви бідні зовсім, а я вам, коли хочете, нараю, як розбагатіти.</p><p>— Нарай, будь ласка!</p><p>— Ось ви що зробіть: у вас сини вже великі, нехай же вони підуть надвечір у поле та займуть чиїх-небудь коней та й заведуть у ліс; тогді, прийшовши додому, і скажуть вам, де тії коні. А я, як шукатиме хто коней, нараю йти до вас, а ви візьміть яку-небудь книжку, подивіться, буцімто ворожите, та й скажете, де коні. От і розбагатієте.</p><p>— Добре! — каже піп.</p><p>Отож він і став так робити: сини позаводять коней у ліс та й поприв'язують. От хазяїн шукає, шукає та почує, що піп уміє ворожить,— до попа. От він і скаже, де коні. То йому і грошей, і того, і сього. Почав багатіть.</p><p>Коли ж ото у якогось чи царя, чи князя, бог його знає, пропали золоті речі якісь чи гроші. До усіх знахарів кидались, до усіх ворожок,— не найдуть. От і дочувсь той цар, що піп такий є, що вгадує. Зараз попа й туди.</p><p>— Скажи,— кажуть,— де такі і такі вещі.</p><p>А піп аж труситься: звісно, не знає нічого.</p><p>— Я,— каже,— не можу вгадать, де вони є.</p><p>— А,— каже цар,— другим угадуєш, а мені не хочеш! Отже, тобі три дні строку, як угадаєш, награжу тебе, а не вгадаєш,— тут тобі й смерть.</p><p>Взяли того попа, заперли у якусь там кімнату і сторожу приставили.</p><p>А тії злодії, що покрали речі, як почули, що привезли попа-ворожку і що заперли його ворожить на три дні, то трохи й спужнулись. От один і каже первого дня увечері:</p><p>— Піду я, — каже, — подивлюсь, що той піп робить.</p><p>І пішов. Прийшов до оконця та й дивиться. Аж піп саме повечеряв та став богу молиться.</p><p>— Господи,— каже, зітхнувши,— уже один і пройшов.— Себто про те, що день уже один пройшов. Злодій відтіля.</p><p>— Біда, братці! Непевний,— каже,— піп, тільки що підійшов я до віконця, він і вгадав; уже один і прийшов.</p><p>От на другий день увечері ізнов той злодій каже:</p><p>— Піду ще під вікно до попа.</p><p>А другий і собі:</p><p>— І я ж піду.</p><p>І пішли. А піп знов богу молиться.</p><p>— Господи,— каже,— уже й другий пройшов.</p><p>Злодії відти; сумують, прийшовши додому: «Знає піп та й знає». На третій день увечері збираються тії два знов до попа під вікно. А третій і собі:</p><p>— І я піду.</p><p>Прийшли. А у попа уже й душі нема: звісно, три дні пройшли,— завтра смерть, аж плаче.</p><p>— Господи,— каже,— що мені робить! Уже всі три пройшли!</p><p>А злодії під вікном:</p><p>— Біда,— кажуть,— знає піп; бач, каже: «Усі три прийшли». Ходімо лучче до нього та будем просить, чи не помилує.</p><p>Уходять до попа та йому в ноги: «Так і так,— кажуть,— угадали ви, ми винуваті; милуйте й жалуйте,— уже тепер до віку й до суду не будем!» Піп той і себе не тямить од радощів, що так прийшлось, звісно,— треба було помирать. От і каже їм:</p><p>— Добре ж, на сей раз прощаю вам, не виявлю; тільки кажіть, де вещі тії, та щоб цілі вони всі були.</p><p>Злодії і сказали йому: там і там. От він до царя.</p><p>— Отам і там,— говорить,— вещі, а злодіїв не можна виворожить.</p><p>А царю бог з ними, із злодіями, аби речі! Послав, познаходили там, де піп сказав, передивились — усі. От цар дав велике награждєніє попу і одпустив додому.</p><p>Оце ж піп і розбагатів уже, годі б уже й ворожить; так од людей одбою нема, так і пливуть: поворожіть та й поворожіть. Звісно, пішла чутка, що цареві речі виворожив. А йому як і ворожить, коли не знає нічогісінько? Посилає він по церковного старосту.</p><p>— Оце я розживсь трохи, — каже. — Спасибі тобі! Та нарай ще, що тепер мені робить: лізуть та й лізуть люди, щоб ворожив, а я не вмію.</p><p>— А ви от як ізробіть, батюшко,— каже староста.— У вас хати ветхії, нічого не стоящі, от ви й стройте скорій собі новий дім, а як построїте, то й перебирайтесь скорій, а старий запаліть, та як буде горіть, то ви бігайте кругом нього та й кричіть: «Лихо моє, пропав мій хліб, згоріла тая книга, що я по їй ворожив!»</p><p>От він так і зробив: нові будинки поставив, вибравсь туди зовсім та ніччю старі й запалив. Збіглись люди на пожар, будинки горять, а піп бігає кругом та знай репетує:</p><p>— Пропав мій хліб тепер, згоріла моя книга, що я ворожив! То оце як прийдуть уже до нього люди, щоб виворожив що, то він і одказує:</p><p>— Що ж, люди добрі, не можу я тепер нічого, книга моя згоріла.</p><p>От його й покинули, не лізуть, а він розживсь, живе собі й гадки не має.</p>
 </article><footer><a href="https://kazky.org.ua/zbirky/verbova/pip-vorozhka">Оригінал на kazky.org.ua</a></footer></main><script>
@@ -48,7 +51,119 @@ h1{line-height:1.2;margin:0 0 1rem} p{margin:0 0 1em} a{color:#245576} footer{ma
     const saved = Number(localStorage.getItem(key));
     if (Number.isInteger(saved) && saved >= 0 && saved < sentences.length) index = saved;
   } catch {}
+  const play = document.querySelector('#play-scene');
+  const preview = document.querySelector('#scene-preview');
+  const sceneStatus = document.querySelector('#scene-status');
+  let sceneRun = 0;
+  let clayScene;
+  async function prepareScene() {
+    const base = 'https://fournarin.github.io/claymation/';
+    const [THREE, {createStage}] = await Promise.all([
+      import(base + 'three-0.162.0/build/three.module.min.js'),
+      import(base + 'lib/claystage.js')
+    ]);
+    const renderer = new THREE.WebGLRenderer({antialias:true});
+    renderer.domElement.setAttribute('role','img');
+    renderer.domElement.setAttribute('aria-label','Хлопці ведуть коней до лісу');
+    try {
+      const stage = await createStage({
+        meta:{seconds:5,loop:false,light:'morning',lens:false,set:{backdrop:0xc5dbba,size:14,back:7}},
+        build({kit,scene,camera}) {
+          camera.position.set(0,3.15,8.6);
+          camera.fov = 36; camera.updateProjectionMatrix();
+          camera.lookAt(0,1.1,0);
+          const ball = new THREE.SphereGeometry(1,24,16);
+          const material = color => kit.clay(color,{prints:.32,boil:.002});
+          const brown=material(0x9b5937), cream=material(0xd49762), dark=material(0x402c29), leaf=material(0x4d784f), leaf2=material(0x718e56), wood=material(0x78573d), coat=material(0x416c93), face=material(0xeab480), hat=material(0xba633f), path=material(0xcdb382);
+          function lump(group,mat,x,y,z,a,b,c,tilt=0) {
+            const m=new THREE.Mesh(ball,mat);
+            m.position.set(x,y,z); m.scale.set(a,b,c); m.rotation.z=tilt;
+            m.castShadow=true; m.receiveShadow=true; group.add(m); return m;
+          }
+          const trail=lump(scene,path,0,-.045,0,5,.06,1.3); trail.castShadow=false;
+          for (const [x,z,h] of [[2.55,-.4,1.7],[3.4,-.8,2.1],[1.75,-1.6,1.55],[.55,-2.55,1.8],[3,.84,1.4],[-2.6,-2.7,1.55]]) {
+            lump(scene,wood,x,h*.42,z,.105,h*.55,.12);
+            lump(scene,leaf,x,h,z,.54,.64,.44);
+            lump(scene,leaf2,x-.24,h-.19,z+.16,.36,.4,.34);
+          }
+          const walkers=[];
+          for (let n=0;n<2;n++) {
+            const group=new THREE.Group(); scene.add(group);
+            const horse=n?brown:cream;
+            lump(group,horse,0,.77,0,.56,.29,.24);
+            lump(group,horse,.38,1.02,0,.19,.36,.17,-.46);
+            lump(group,dark,.24,1.08,-.04,.12,.32,.15,-.46);
+            lump(group,horse,.55,1.25,0,.29,.17,.16,-.27);
+            lump(group,dark,.753,1.18,0,.1,.094,.13);
+            lump(group,horse,.43,1.43,.07,.055,.125,.045,.23);
+            lump(group,horse,.43,1.43,-.07,.055,.125,.045,.23);
+            lump(group,dark,.59,1.28,.148,.031,.031,.024);
+            lump(group,dark,-.6,.59,0,.09,.3,.095,-.46);
+            const legs=[];
+            for (const x of [-.34,.34]) for(const z of [-.13,.13]) {
+              const pivot=new THREE.Group(); pivot.position.set(x,.65,z); group.add(pivot);
+              lump(pivot,horse,0,-.26,0,.073,.29,.073);
+              lump(pivot,dark,.035,-.53,0,.09,.07,.08); legs.push(pivot);
+            }
+            lump(group,coat,1.22,.59,0,.16,.26,.135);
+            lump(group,face,1.24,.91,0,.14,.15,.13);
+            lump(group,hat,1.22,1.015,0,.17,.09,.15);
+            lump(group,coat,1.04,.66,.05,.18,.061,.055,.18);
+            lump(group,wood,.865,.74,.04,.016,.41,.016,.22);
+            for (const z of [-.074,.074]) {
+              const pivot=new THREE.Group(); pivot.position.set(1.22,.42,z); group.add(pivot);
+              lump(pivot,dark,0,-.17,0,.055,.19,.054);
+              lump(pivot,dark,.04,-.34,0,.086,.063,.058); legs.push(pivot);
+            }
+            walkers.push({group,legs});
+          }
+          return {update(t){
+            const beat=Math.floor(t*12)/12;
+            walkers.forEach(({group,legs},n)=>{
+              group.position.set(-2.5+beat*.78-n*.75,.025*Math.abs(Math.sin(beat*9+n)),.56-n*1.08-beat*.13);
+              legs.forEach((leg,k)=>{leg.rotation.z=.31*Math.sin(beat*9+n+(k===0||k===3||k===4?0:Math.PI));});
+            });
+          }};
+        }
+      },{renderer,width:640,height:360});
+      return {stage,canvas:renderer.domElement};
+    } catch (error) { renderer.dispose(); throw error; }
+  }
+  play.addEventListener('click', async () => {
+    const run = ++sceneRun;
+    play.disabled = true;
+    sceneStatus.textContent = 'Завантаження…';
+    try {
+      clayScene ??= prepareScene().catch(error => { clayScene = null; throw error; });
+      const {stage,canvas} = await clayScene;
+      if (run !== sceneRun) return;
+      preview.replaceChildren(canvas);
+      sceneStatus.textContent = '';
+      stage.shoot(0);
+      let started;
+      let frame = 0;
+      function animate(now) {
+        if (run !== sceneRun) return;
+        started ??= now;
+        const nextFrame = Math.min(60, Math.floor((now-started)*.012));
+        if (nextFrame !== frame) { stage.shoot(nextFrame/12); frame=nextFrame; }
+        if (frame < 60) requestAnimationFrame(animate);
+        else { play.disabled = false; play.textContent = 'Показати ще раз'; }
+      }
+      requestAnimationFrame(animate);
+    } catch {
+      if (run !== sceneRun) return;
+      sceneStatus.textContent = 'Не вдалося показати сцену в цьому браузері.';
+      play.disabled = false;
+    }
+  });
   function show() {
+    sceneRun++;
+    preview.replaceChildren();
+    sceneStatus.textContent = "";
+    play.disabled = false;
+    play.textContent = "Оживити сцену";
+    document.querySelector("#horse-scene").hidden = !sentences[index].includes("коней та й заведуть у ліс");
     sentence.textContent = sentences[index];
     position.textContent = `${index + 1} / ${sentences.length}`;
     jumpNumber.value = index + 1;
